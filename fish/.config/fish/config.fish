@@ -7,10 +7,12 @@ set --export --global TERMINAL foot
 set --export --global CLICOLOR 1
 set --export --global GPG_TTY (tty)
 set --export --global LESS "FRX"
+set --export --global GH_STACK_BACKGROUND terminal
 
 fish_add_path --global ~/.local/bin           # executables installed by pip/pipx
 fish_add_path --global ~/.cargo/bin           # executables installed by cargo
 
+fish_config theme choose nord
 
 # Starship is the minimal, fast, and  customizable prompt for any shell.
 if status is-interactive; and type -q starship
