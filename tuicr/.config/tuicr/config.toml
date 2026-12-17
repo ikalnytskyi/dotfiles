@@ -1,0 +1,3 @@
+theme = "nord-dark"
+diff_view = "side-by-side"
+show_file_list = false
